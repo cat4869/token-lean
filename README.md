@@ -21,14 +21,14 @@ After upgrading OpenCode or OMO, rerun the test suite and at least one real fore
 ## Installation
 
 ```bash
-npm install token-lean
+npm install @cat4869/token-lean
 ```
 
 Add the plugin to your OpenCode config:
 
 ```json
 {
-  "plugin": ["token-lean"]
+  "plugin": ["@cat4869/token-lean"]
 }
 ```
 

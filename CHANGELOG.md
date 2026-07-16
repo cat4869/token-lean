@@ -5,6 +5,7 @@
 - Validate compatibility with OpenCode 1.18.2 and oh-my-openagent 4.18.2.
 - Fix replay helper imports to load `distillBackgroundResult` from `src/distillation.ts`.
 - Add README, LICENSE, package metadata, package `files`, check scripts, and dry-run pack script.
+- Publish npm package under the `@cat4869/token-lean` scope because the unscoped name is blocked by npm similarity protection.
 - Add CI workflow, sanitized OMO formatter fixtures, and `npm publish --dry-run` script for public release preparation.
 - Move `@opencode-ai/plugin` to peer/dev dependency metadata for cleaner publishing.
 - Align documented OpenCode plugin support floor to `@opencode-ai/plugin >=1.17.15`.

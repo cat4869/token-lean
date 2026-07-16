@@ -6,9 +6,7 @@ Security fixes are expected to target the latest published `0.x` release.
 
 ## Reporting a vulnerability
 
-Before the public GitHub repository exists, report issues directly to the maintainer.
-
-After publication, use GitHub Security Advisories for private vulnerability reports when available, or open a minimal public issue if the report does not expose sensitive information.
+Use GitHub Security Advisories for private vulnerability reports when available, or open a minimal public issue if the report does not expose sensitive information.
 
 ## Security model
 

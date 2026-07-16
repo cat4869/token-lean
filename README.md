@@ -24,7 +24,7 @@ Expected support floor:
 - OpenCode `>=1.17.15`
 - OMO `>=4.16.3`
 
-Future OpenCode/OMO updates should be verified with the post-upgrade gates in `env-upkeep-oc`.
+After upgrading OpenCode or OMO, rerun the verification suite and at least one real foreground/background sentinel check before relying on the plugin in long-running workflows.
 
 ## Installation
 
@@ -39,7 +39,7 @@ Then add the plugin entry to your OpenCode config. During local development, a d
 ```json
 {
   "plugin": [
-    "file:///Users/you/.config/opencode/token-lean/src/index.ts"
+    "file:///absolute/path/to/token-lean/src/index.ts"
   ]
 }
 ```
@@ -118,7 +118,7 @@ Example plugin entry:
 ```json
 {
   "plugin": [
-    "file:///Users/you/.config/opencode/token-lean/src/index.ts"
+    "file:///absolute/path/to/token-lean/src/index.ts"
   ]
 }
 ```
@@ -161,9 +161,9 @@ For real runtime validation, use both:
 
 Do not treat cross-process `bg_...` retrieval as a plugin guarantee. On OpenCode `1.18.2` + OMO `4.18.2`, `background_output(bg_...)` can return `Task not found` after the launching `opencode run` process exits, even when `token-lean` result compression and background distillation are disabled and the child session completed successfully. This is a CLI/headless background task handle lifecycle limitation, not a `token-lean` compression invariant.
 
-## Measured local replay
+## Measured replay
 
-On one local OpenCode DB snapshot:
+On one maintainer replay snapshot:
 
 - `background_output` completed parts: 142
 - `distilled`: 69
@@ -176,13 +176,13 @@ These are replay measurements, not universal promises. Savings vary with OMO for
 
 ## Development status
 
-Current status: `v0.2.0` local-stable.
+Current status: `v0.2.0`.
 
 Release engineering status:
 
 - package metadata, CI, license, changelog, sanitized fixtures, and dry-run packaging are prepared;
-- `token-lean` npm name returned `E404` during preflight, so the name appears available;
-- real OpenCode foreground/background/parent-view E2E gates passed locally on OpenCode `1.18.2` + OMO `4.18.2`.
+- package-name availability and publish permissions should be checked before each release;
+- real OpenCode foreground/background/parent-view E2E gates passed on OpenCode `1.18.2` + OMO `4.18.2`.
 
 ## Publishing checklist
 

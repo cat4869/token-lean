@@ -14,6 +14,6 @@
 
 ## 0.1.0 - 2026-07-13
 
-- Initial local OpenCode plugin.
+- Initial OpenCode plugin.
 - Add reminder deduplication, task/background result cleanup, tool description compression, and strict background distillation.
 - Add unit coverage for fail-open behavior, config flags, performance, and Part update persistence paths.

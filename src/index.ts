@@ -121,7 +121,7 @@ function extractSessionId(parts: any[]): string | undefined {
 }
 
 // --- Plan 4: Tool description intelligent compression ---
-// Audit-confirmed capability keywords (bg_3bcda85f Q4)
+// Capability keywords that should survive built-in tool description compression.
 const CAPABILITY_KEYWORDS = [
   // Multimedia
   'image', 'images', 'PDF', 'PDFs', 'video', 'audio', 'binary',

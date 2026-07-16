@@ -95,16 +95,3 @@ One maintainer replay snapshot showed:
 - 43.24% changed-output savings.
 
 These numbers are not a guarantee. Savings depend on task shape, OMO formatter behavior, tokenizer, and whether later turns include the optimized Part.
-
-## Release
-
-Before publishing:
-
-```bash
-bun run check
-bun run test
-bun run pack:dry-run
-npm publish --dry-run
-```
-
-The package publishes TypeScript source because OpenCode plugin loading runs in a Bun-capable environment.

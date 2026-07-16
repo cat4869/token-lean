@@ -39,6 +39,7 @@
   "bugs": {
     "url": "https://github.com/cat4869/token-lean/issues"
   },
+  "author": "cat4869",
   "license": "MIT",
   "engines": {
     "bun": ">=1.2.0"

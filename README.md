@@ -26,6 +26,36 @@ Expected support floor:
 
 Future OpenCode/OMO updates should be verified with the post-upgrade gates in `env-upkeep-oc`.
 
+## Installation
+
+Install the package:
+
+```bash
+npm install token-lean
+```
+
+Then add the plugin entry to your OpenCode config. During local development, a direct file URL is the most explicit form:
+
+```json
+{
+  "plugin": [
+    "file:///Users/you/.config/opencode/token-lean/src/index.ts"
+  ]
+}
+```
+
+If your OpenCode setup resolves npm package names directly from the `plugin` array, use:
+
+```json
+{
+  "plugin": [
+    "token-lean"
+  ]
+}
+```
+
+Keep the local file URL form when developing or testing unreleased changes.
+
 ## Safety model
 
 `token-lean` does not patch OpenCode's SQLite database directly.
@@ -148,11 +178,11 @@ These are replay measurements, not universal promises. Savings vary with OMO for
 
 Current status: `v0.2.0` local-stable.
 
-Before publishing broadly:
+Release engineering status:
 
-- add a real repository URL once the public repo exists;
-- run real OpenCode foreground/background/parent-view E2E gates;
-- review package name availability on npm.
+- package metadata, CI, license, changelog, sanitized fixtures, and dry-run packaging are prepared;
+- `token-lean` npm name returned `E404` during preflight, so the name appears available;
+- real OpenCode foreground/background/parent-view E2E gates passed locally on OpenCode `1.18.2` + OMO `4.18.2`.
 
 ## Publishing checklist
 

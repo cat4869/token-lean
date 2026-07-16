@@ -1,0 +1,9 @@
+{
+  "reminderDedup": true,
+  "resultCompression": true,
+  "backgroundResultDistillation": true,
+  "backgroundDistillMinChars": 10000,
+  "backgroundDistillMinSavings": 2000,
+  "runtimeProbe": false,
+  "toolDescriptionCompress": true
+}

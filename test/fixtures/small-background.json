@@ -1,0 +1,19 @@
+{
+  "original": "Task Result\n\nTask ID: bg_small\n\n---\n\nSmall assistant result.",
+  "messages": [
+    {
+      "info": {
+        "role": "assistant"
+      },
+      "parts": [
+        {
+          "type": "text",
+          "text": "Small assistant result."
+        }
+      ]
+    }
+  ],
+  "minChars": 1000,
+  "minSavings": 10,
+  "expectedReason": "below-min-chars"
+}

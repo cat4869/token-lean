@@ -1,0 +1,48 @@
+{
+  "original": "Task Result\n\nTask ID: bg_large\n\n---\n\nFinal answer kept for parent.\n\nReasoning block that remains recoverable in the child session and should be removed from the parent projection.\n\nNested tool output that also remains recoverable in the child session and should be removed from the parent projection.\n\nSecond final answer paragraph kept for parent.",
+  "messages": [
+    {
+      "info": {
+        "role": "assistant"
+      },
+      "parts": [
+        {
+          "type": "text",
+          "text": "Final answer kept for parent."
+        },
+        {
+          "type": "reasoning",
+          "text": "Reasoning block that remains recoverable in the child session and should be removed from the parent projection."
+        }
+      ]
+    },
+    {
+      "info": {
+        "role": "tool"
+      },
+      "parts": [
+        {
+          "type": "tool",
+          "state": {
+            "output": "Nested tool output that also remains recoverable in the child session and should be removed from the parent projection."
+          }
+        }
+      ]
+    },
+    {
+      "info": {
+        "role": "assistant"
+      },
+      "parts": [
+        {
+          "type": "text",
+          "text": "Second final answer paragraph kept for parent."
+        }
+      ]
+    }
+  ],
+  "minChars": 20,
+  "minSavings": 20,
+  "expectedReason": "distilled",
+  "expectedOutput": "Task Result\n\nTask ID: bg_large\n\n---\n\nFinal answer kept for parent.\n\nSecond final answer paragraph kept for parent."
+}

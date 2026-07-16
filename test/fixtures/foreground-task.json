@@ -1,0 +1,5 @@
+{
+  "sessionId": "ses_fixture_foreground",
+  "original": "<task_metadata>\n<task_id>task_fixture</task_id>\n<session_id>ses_fixture_foreground</session_id>\n<category>quick</category>\n</task_metadata>\n\n## SUBAGENT WORK COMPLETED\n\n**Subagent Response:**\n\nFixture foreground result preserved.\n\n---\n\nto continue: task(task_id=\"ses_fixture_foreground\", prompt=\"more work\")",
+  "expected": "\n\n## SUBAGENT WORK COMPLETED\n\n**Subagent Response:**\n\nFixture foreground result preserved.\n\n---\n[result compressed by token-lean, full session: ses_fixture_foreground]"
+}

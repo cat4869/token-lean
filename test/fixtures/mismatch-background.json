@@ -1,0 +1,23 @@
+{
+  "original": "Task Result\n\nTask ID: bg_mismatch\n\n---\n\nFinal answer kept for parent.\n\nUnexpected formatter line not present in child.\n\nSecond final answer paragraph kept for parent.",
+  "messages": [
+    {
+      "info": {
+        "role": "assistant"
+      },
+      "parts": [
+        {
+          "type": "text",
+          "text": "Final answer kept for parent."
+        },
+        {
+          "type": "text",
+          "text": "Second final answer paragraph kept for parent."
+        }
+      ]
+    }
+  ],
+  "minChars": 20,
+  "minSavings": 10,
+  "expectedReason": "body-reconstruction-mismatch"
+}
